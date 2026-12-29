@@ -1,0 +1,611 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "nama": "Admin",
+      "email": "admin@gmail.com",
+      "password": "123456",
+      "roleId": 1,
+      "permissions": [
+        "dashboard.view",
+        "mahasiswa.view",
+        "mahasiswa.create",
+        "mahasiswa.edit",
+        "mahasiswa.delete",
+        "dosen.view",
+        "dosen.create",
+        "dosen.edit",
+        "dosen.delete",
+        "matakuliah.view",
+        "matakuliah.create",
+        "matakuliah.edit",
+        "matakuliah.delete",
+        "kelas.view",
+        "kelas.create",
+        "kelas.edit",
+        "kelas.delete",
+        "user.manage"
+      ]
+    },
+    {
+      "id": 2,
+      "nama": "uji",
+      "email": "uji@gmail.com",
+      "password": "123456",
+      "roleId": 2,
+      "permissions": [
+        "dashboard.view",
+        "mahasiswa.view",
+        "mahasiswa.create",
+        "mahasiswa.edit",
+        "dosen.create",
+        "dosen.edit",
+        "matakuliah.view",
+        "matakuliah.create",
+        "matakuliah.edit",
+        "kelas.create",
+        "kelas.edit"
+      ]
+    },
+    {
+      "id": 3,
+      "nama": "Rudi",
+      "email": "rudi@gmail.com",
+      "password": "123456",
+      "roleId": 3,
+      "permissions": [
+        "dashboard.view",
+        "mahasiswa.view",
+        "dosen.view",
+        "matakuliah.view",
+        "kelas.view"
+      ]
+    },
+    {
+      "id": 4,
+      "nama": "Sari",
+      "email": "sari@gmail.com",
+      "password": "123456",
+      "roleId": 3,
+      "permissions": [
+        "dashboard.view",
+        "mahasiswa.view",
+        "dosen.view",
+        "matakuliah.view",
+        "kelas.view"
+      ]
+    },
+    {
+      "id": 5,
+      "nama": "Tono",
+      "email": "tono@gmail.com",
+      "password": "123456",
+      "roleId": 3,
+      "permissions": [
+        "dashboard.view",
+        "mahasiswa.view",
+        "dosen.view",
+        "matakuliah.view",
+        "kelas.view"
+      ]
+    },
+    {
+      "id": 6,
+      "nama": "Umi",
+      "email": "umi@gmail.com",
+      "password": "123456",
+      "roleId": 3,
+      "permissions": [
+        "dashboard.view",
+        "mahasiswa.view",
+        "dosen.view",
+        "matakuliah.view",
+        "kelas.view"
+      ]
+    },
+    {
+      "id": 7,
+      "nama": "Vina",
+      "email": "vina@gmail.com",
+      "password": "123456",
+      "roleId": 3,
+      "permissions": [
+        "dashboard.view",
+        "mahasiswa.view",
+        "dosen.view",
+        "matakuliah.view",
+        "kelas.view"
+      ]
+    }
+  ],
+  "dosen": [
+    {
+      "nidn": "0601018801",
+      "nama": "Dr. Rina Wulandari, M.Kom",
+      "email": "rina@dosen.ac.id",
+      "status": true,
+      "maxSks": 12,
+      "id": 1
+    },
+    {
+      "id": 2,
+      "nidn": "0615058502",
+      "nama": "Agus Prasetyo, M.T",
+      "email": "agus@dosen.ac.id",
+      "status": true,
+      "maxSks": 12
+    },
+    {
+      "nidn": "0678945644",
+      "nama": "Faradiana M.Kom",
+      "email": "diana@dosen.ac.id",
+      "status": true,
+      "id": 3,
+      "maxSks": 12
+    },
+    {
+      "id": 4,
+      "nidn": "0620188800",
+      "nama": "Budi Hartono, M.Kom",
+      "email": "budi@dosen.ac.id",
+      "status": true,
+      "maxSks": 12
+    },
+    {
+      "id": 5,
+      "nidn": "0621198801",
+      "nama": "Citra Dewanti, M.T",
+      "email": "citra@dosen.ac.id",
+      "status": true,
+      "maxSks": 12
+    },
+    {
+      "id": 6,
+      "nidn": "0622208802",
+      "nama": "Dedi Setiawan, M.Kom",
+      "email": "dedi@dosen.ac.id",
+      "status": true,
+      "maxSks": 12
+    },
+    {
+      "id": 7,
+      "nidn": "0623218803",
+      "nama": "Eka Rahayu, M.Cs",
+      "email": "eka@dosen.ac.id",
+      "status": false,
+      "maxSks": 12
+    },
+    {
+      "id": 8,
+      "nidn": "0624228804",
+      "nama": "Faisal Hakim, M.T",
+      "email": "faisal@dosen.ac.id",
+      "status": true,
+      "maxSks": 12
+    },
+    {
+      "id": 9,
+      "nidn": "0625238805",
+      "nama": "Gita Anjani, M.Kom",
+      "email": "gita@dosen.ac.id",
+      "status": true,
+      "maxSks": 12
+    },
+    {
+      "id": 10,
+      "nidn": "0626248806",
+      "nama": "Hendra Wijaya, M.T",
+      "email": "hendra@dosen.ac.id",
+      "status": true,
+      "maxSks": 12
+    },
+    {
+      "id": 11,
+      "nidn": "0627258807",
+      "nama": "Intan Permadi, M.Cs",
+      "email": "intan@dosen.ac.id",
+      "status": false,
+      "maxSks": 12
+    },
+    {
+      "id": 12,
+      "nidn": "0628268808",
+      "nama": "Joko Santoso, M.Kom",
+      "email": "joko@dosen.ac.id",
+      "status": true,
+      "maxSks": 12
+    }
+  ],
+  "matakuliah": [
+    {
+      "id": 1,
+      "kode": "TIF301",
+      "nama": "Pemrograman Web Lanjut",
+      "sks": 3,
+      "semester": 5,
+      "dosenId": 1
+    },
+    {
+      "id": 2,
+      "kode": "TIF302",
+      "nama": "Pemrograman Perangkat Bergerak",
+      "sks": 3,
+      "semester": 5,
+      "dosenId": 2
+    },
+    {
+      "id": 3,
+      "kode": "TIF303",
+      "nama": "Pemrograman Berbasis Web",
+      "sks": 3,
+      "semester": 4,
+      "dosenId": 1
+    },
+    {
+      "id": 4,
+      "kode": "TIF304",
+      "nama": "Kalkulus",
+      "sks": 4,
+      "semester": 2,
+      "dosenId": 10
+    },
+    {
+      "id": 5,
+      "kode": "TIF305",
+      "nama": "Algoritma dan Pemrograman",
+      "sks": 3,
+      "semester": 1,
+      "dosenId": 1
+    },
+    {
+      "id": 6,
+      "kode": "TIF306",
+      "nama": "Struktur Data",
+      "sks": 3,
+      "semester": 2,
+      "dosenId": 2
+    },
+    {
+      "id": 7,
+      "kode": "TIF307",
+      "nama": "Basis Data",
+      "sks": 3,
+      "semester": 3,
+      "dosenId": 3
+    },
+    {
+      "id": 8,
+      "kode": "TIF308",
+      "nama": "Jaringan Komputer",
+      "sks": 3,
+      "semester": 3,
+      "dosenId": 4
+    },
+    {
+      "id": 9,
+      "kode": "TIF309",
+      "nama": "Rekayasa Perangkat Lunak",
+      "sks": 3,
+      "semester": 4,
+      "dosenId": 5
+    },
+    {
+      "id": 10,
+      "kode": "TIF310",
+      "nama": "Sistem Operasi",
+      "sks": 3,
+      "semester": 4,
+      "dosenId": 6
+    },
+    {
+      "id": 11,
+      "kode": "TIF311",
+      "nama": "Kecerdasan Buatan",
+      "sks": 3,
+      "semester": 6,
+      "dosenId": 9
+    },
+    {
+      "id": 12,
+      "kode": "TIF312",
+      "nama": "Keamanan Informasi",
+      "sks": 2,
+      "semester": 6,
+      "dosenId": 8
+    },
+    {
+      "id": 13,
+      "kode": "TIF313",
+      "nama": "Data Mining",
+      "sks": 3,
+      "semester": 5,
+      "dosenId": 10
+    }
+  ],
+  "roles": [
+    {
+      "id": 1,
+      "nama": "Admin",
+      "permissions": [
+        "dashboard.view",
+        "mahasiswa.view",
+        "mahasiswa.create",
+        "mahasiswa.edit",
+        "mahasiswa.delete",
+        "dosen.view",
+        "dosen.create",
+        "dosen.edit",
+        "dosen.delete",
+        "matakuliah.view",
+        "matakuliah.create",
+        "matakuliah.edit",
+        "matakuliah.delete",
+        "kelas.view",
+        "kelas.create",
+        "kelas.edit",
+        "kelas.delete",
+        "user.manage"
+      ]
+    },
+    {
+      "id": 2,
+      "nama": "Operator",
+      "permissions": [
+        "dashboard.view",
+        "mahasiswa.view",
+        "mahasiswa.create",
+        "mahasiswa.edit",
+        "dosen.view",
+        "dosen.create",
+        "dosen.edit",
+        "matakuliah.view",
+        "matakuliah.create",
+        "matakuliah.edit",
+        "kelas.view",
+        "kelas.create",
+        "kelas.edit"
+      ]
+    },
+    {
+      "id": 3,
+      "nama": "User",
+      "permissions": [
+        "dashboard.view",
+        "mahasiswa.view",
+        "dosen.view",
+        "matakuliah.view",
+        "kelas.view"
+      ]
+    }
+  ],
+  "mahasiswa": [
+    {
+      "id": 1,
+      "nim": "A11.2024.16000",
+      "nama": "Budi Santoso",
+      "status": true,
+      "maxSks": 24
+    },
+    {
+      "id": 2,
+      "nim": "A11.2024.16001",
+      "nama": "Siti Aminah",
+      "status": false,
+      "maxSks": 24
+    },
+    {
+      "nim": "A11.2024.16002",
+      "nama": "Rizki Pratama",
+      "status": true,
+      "id": 3,
+      "maxSks": 24
+    },
+    {
+      "id": 4,
+      "nim": "A11.2024.16003",
+      "nama": "Andi Pratama",
+      "status": true,
+      "maxSks": 24
+    },
+    {
+      "id": 5,
+      "nim": "A11.2024.16004",
+      "nama": "Dewi Lestari",
+      "status": true,
+      "maxSks": 24
+    },
+    {
+      "id": 6,
+      "nim": "A11.2024.16005",
+      "nama": "Eko Saputra",
+      "status": true,
+      "maxSks": 24
+    },
+    {
+      "id": 7,
+      "nim": "A11.2024.16006",
+      "nama": "Fitri Handayani",
+      "status": false,
+      "maxSks": 24
+    },
+    {
+      "id": 8,
+      "nim": "A11.2024.16007",
+      "nama": "Gilang Ramadhan",
+      "status": true,
+      "maxSks": 24
+    },
+    {
+      "id": 9,
+      "nim": "A11.2024.16008",
+      "nama": "Hana Permata",
+      "status": true,
+      "maxSks": 24
+    },
+    {
+      "id": 10,
+      "nim": "A11.2024.16009",
+      "nama": "Indra Kusuma",
+      "status": false,
+      "maxSks": 24
+    },
+    {
+      "id": 11,
+      "nim": "A11.2024.16010",
+      "nama": "Jihan Aulia",
+      "status": true,
+      "maxSks": 24
+    },
+    {
+      "id": 12,
+      "nim": "A11.2024.16011",
+      "nama": "Kurniawan Adi",
+      "status": true,
+      "maxSks": 24
+    }
+  ],
+  "kelas": [
+    {
+      "kode": "A11.4501",
+      "nama": "Basis Data",
+      "kapasitas": 40,
+      "dosenId": 3,
+      "mataKuliahId": 7,
+      "mahasiswaIds": [
+        1,
+        3,
+        4,
+        5,
+        9,
+        6,
+        12,
+        11
+      ],
+      "id": 1
+    },
+    {
+      "kode": "A11.4701",
+      "nama": "Pemrograman Sisi Klien",
+      "kapasitas": 30,
+      "dosenId": 1,
+      "id": 3,
+      "mataKuliahId": 1,
+      "mahasiswaIds": [
+        1,
+        3,
+        6,
+        8
+      ]
+    },
+    {
+      "kode": "A11.4801",
+      "nama": "Pemrograman Web",
+      "kapasitas": 30,
+      "dosenId": 1,
+      "id": 4,
+      "mataKuliahId": 3,
+      "mahasiswaIds": [
+        1,
+        4,
+        9
+      ]
+    },
+    {
+      "kode": "A11.4802",
+      "nama": "Jaringan Dasar",
+      "kapasitas": 35,
+      "dosenId": 4,
+      "id": 5,
+      "mataKuliahId": 8,
+      "mahasiswaIds": [
+        1,
+        5,
+        11
+      ]
+    },
+    {
+      "kode": "A11.4803",
+      "nama": "Struktur Data",
+      "kapasitas": 40,
+      "dosenId": 2,
+      "mataKuliahId": 6,
+      "mahasiswaIds": [
+        1,
+        3,
+        12,
+        8,
+        6
+      ],
+      "id": 6
+    },
+    {
+      "kode": "A11.4804",
+      "nama": "Sistem Operasi",
+      "kapasitas": 30,
+      "dosenId": 6,
+      "id": 7,
+      "mataKuliahId": 10,
+      "mahasiswaIds": [
+        1,
+        6
+      ]
+    },
+    {
+      "kode": "A11.4805",
+      "nama": "Kecerdasan Buatan",
+      "kapasitas": 35,
+      "dosenId": 9,
+      "id": 8,
+      "mataKuliahId": 11,
+      "mahasiswaIds": [
+        1,
+        8
+      ]
+    },
+    {
+      "kode": "A11.4806",
+      "nama": "Rekayasa Perangkat Lunak",
+      "kapasitas": 40,
+      "dosenId": 5,
+      "id": 9,
+      "mataKuliahId": 9,
+      "mahasiswaIds": [
+        4,
+        9
+      ]
+    },
+    {
+      "kode": "A11.4807",
+      "nama": "Keamanan Siber",
+      "kapasitas": 30,
+      "dosenId": 8,
+      "id": 10,
+      "mataKuliahId": 12,
+      "mahasiswaIds": [
+        5
+      ]
+    },
+    {
+      "kode": "A11.4808",
+      "nama": "Data Mining",
+      "kapasitas": 35,
+      "dosenId": 10,
+      "id": 11,
+      "mataKuliahId": 13,
+      "mahasiswaIds": []
+    },
+    {
+      "kode": "A11.4506",
+      "nama": "Kalkulus",
+      "kapasitas": 40,
+      "dosenId": 10,
+      "mataKuliahId": 4,
+      "mahasiswaIds": [
+        3,
+        4,
+        6
+      ],
+      "id": 12
+    }
+  ]
+}
